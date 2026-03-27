@@ -1,0 +1,39 @@
+{
+  "services": [
+    {
+      "title": "Emergency Plumbing Repair",
+      "category": "Plumber",
+      "price": 49,
+      "description": "Fix leakages, clogged drains, and urgent plumbing issues.",
+      "imageUrl": "https://images.unsplash.com/photo-1581578731548-c64695cc6952"
+    },
+    {
+      "title": "Home Electrical Inspection",
+      "category": "Electrician",
+      "price": 59,
+      "description": "Complete home wiring and switchboard safety check.",
+      "imageUrl": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4"
+    },
+    {
+      "title": "Deep Home Cleaning",
+      "category": "Cleaning",
+      "price": 89,
+      "description": "Professional deep cleaning for kitchen, bathrooms, and living areas.",
+      "imageUrl": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac"
+    }
+  ],
+  "bookings": [
+    {
+      "date": "2026-04-01",
+      "time": "10:30",
+      "address": "221B Baker Street",
+      "status": "pending"
+    },
+    {
+      "date": "2026-04-03",
+      "time": "14:00",
+      "address": "742 Evergreen Terrace",
+      "status": "accepted"
+    }
+  ]
+}
